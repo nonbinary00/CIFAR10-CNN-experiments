@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environments
+.env
+venv/
+.venv/
+
+# Data (datasets)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.pth
+*.pt
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
